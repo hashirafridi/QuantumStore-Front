@@ -1,0 +1,1011 @@
+
+main{
+  background-color: rgb(51, 53, 54);
+}
+
+
+.gameInfo {
+  margin: auto;
+  padding: 20px;
+  max-width: 100%;
+}
+
+.detailBanner {
+  color: aliceblue;
+  width: 90%;
+  max-width: 1200px;
+  background-color: #1f2122;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 23px;
+}
+
+.detailLogo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  border-bottom: 1px solid grey;
+  margin: 20px 35px;
+  padding: 20px 10px;
+  text-align: center;
+}
+
+.detailLogo img {
+  border-radius: 23px;
+  width: 100%;
+  max-width: 200px;
+  margin-bottom: 20px;
+  height: 150px;
+}
+
+.detailText {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: static;
+  border-right: none;
+  padding-right: 0;
+  gap: 20px;
+  width: 100%;
+}
+
+.detailText h2 {
+  font-size: 1.5rem;
+  color: #fff;
+  margin: 15px 5px;
+}
+
+.detailText h2 em {
+  color: gray;
+}
+
+.detailTextIcon {
+  padding-left: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin: 30px;
+}
+
+.detailTextIcon h5 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 5px;
+}
+
+.detailBtn {
+  color: aliceblue;
+  background-color: palevioletred;
+  border-radius: 20px;
+  border: none;
+  padding: 15px 35px;
+  margin: 25px 50px;
+  font-size: 1rem;
+  cursor: pointer;
+  width: 100%;
+  max-width: 250px;
+}
+
+.detailBtn:hover {
+  color: palevioletred;
+  background: none;
+  border: 1px solid palevioletred;
+}
+
+.description {
+  padding: 20px 10px;
+  margin: 10px 0;
+}
+
+.description p {
+  color: #666;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+.gameImgs {
+  position: relative;
+}
+
+.trailerCategory {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.trailer {
+  border-right: none;
+  border-bottom: 1px solid gray;
+  display: block;
+  padding-right: 0;
+  padding-bottom: 30px;
+  width: 100%;
+}
+
+.trailer iframe {
+  border-radius: 23px;
+  margin: 30px;
+  width: 90%;
+  height: auto;
+  aspect-ratio: 16/9;
+}
+
+.category {
+  margin-left: 0;
+  font-size: 1rem;
+  color: rgb(129, 132, 134);
+  font-weight: bold;
+  width: 100%;
+  padding: 20px 0;
+}
+
+.category ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.category ul li {
+  padding: 10px 0;
+}
+
+.gamePics {
+  display: flex;
+  overflow-x: auto;
+  overflow-y: hidden;
+  gap: 15px;
+  margin: 30px 10px;
+  padding: 5px;
+  scrollbar-width: thin;
+}
+
+.gamePics img {
+  width: 250px;
+  height: 150px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.detailBtn2 {
+  position: static;
+  margin: 20px auto;
+  display: block;
+}
+
+.systemRequirements {
+  width: 90%;
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 20px;
+  color: aliceblue;
+  background: #1f2122;
+  border-radius: 23px;
+}
+
+.requirements {
+  background: #1f2122;
+  border-radius: 23px;
+  padding: 1.5rem;
+}
+
+.requirements h1 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  font-style: italic;
+  text-align: center;
+  position: relative;
+  left: -10%;
+
+}
+
+.requirements h1 em {
+  color: palevioletred;
+  text-decoration: underline;
+}
+
+.reqList {
+  display: flex;
+  flex-direction: column;
+  margin: 10px 0;
+  padding: 10px 0;
+  gap: 20px;
+  border-top: 1px solid gray;
+  border-bottom: 1px solid gray;
+}
+
+.reqList > * {
+  border-left: none;
+  border-bottom: 1px solid gray;
+  padding-left: 0;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+}
+
+.reqList > *:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.reqList > * ul {
+  font-size: 1rem;
+  margin: 5px 0;
+  padding-left: 20px;
+}
+
+.reqList > * ul li {
+  padding: 5px 0;
+}
+
+.reqList > * ul li em {
+  color: palevioletred;
+}
+
+.similarGames {
+  width: 90%;
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 20px;
+  color: aliceblue;
+  background: #1f2122;
+  border-radius: 23px;
+}
+
+.similarGamesContainer {
+  margin: 10px 0;
+  padding: 10px 0;
+}
+
+.similarGamesContainer h1 {
+  font-size: 1.5rem;
+  text-align: center;
+}
+
+.similarGamesContainer h1 em {
+  color: palevioletred;
+  text-decoration: underline;
+  font-size: 1.7rem;
+}
+
+.similarGamesList {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  margin: 10px 0;
+  padding: 10px 5px;
+  scrollbar-width: thin;
+}
+
+.similarCard {
+  min-width: 150px;
+  width: 150px;
+  background-color: #333536;
+  border-radius: 15px;
+}
+
+.similarCard img {
+  border-radius: 15px;
+  width:95%;
+  height: auto;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  margin: 5px auto;
+  padding: 5px;
+}
+
+
+.similarCard h2 {
+  font-size: 1rem;
+  color: #fff;
+  text-align: center;
+  margin: 10px 0 5px;
+}
+
+.similarCard h2 em {
+  color: gray;
+  font-size: 0.8rem;
+  display: block;
+}
+
+/* Medium screens (tablets) */
+@media (min-width: 768px) {
+  .detailLogo {
+    flex-direction: row;
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .detailLogo img {
+    margin-bottom: 0;
+    margin-right: 30px;
+  }
+
+  .detailText {
+    flex-direction: row;
+    align-items: flex-start;
+    text-align: left;
+    position: relative;
+    left: 0;
+    border-right: 1px solid grey;
+    padding-right: 30px;
+    gap: 50px;
+  }
+
+  .detailTextIcon {
+    padding-left: 30px;
+    justify-content: flex-start;
+  }
+
+  .detailBtn {
+    margin-right: 0;
+    width: auto;
+  }
+
+  .trailerCategory {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .trailer {
+    border-right: 1px solid gray;
+    border-bottom: none;
+    padding-right: 30px;
+    padding-bottom: 0;
+    width: auto;
+    flex: 2;
+  }
+
+  .category {
+    margin-left: 30px;
+    flex: 1;
+  }
+
+  .reqList {
+    flex-direction: row;
+  }
+
+  .reqList > * {
+    border-left: 1px solid gray;
+    border-bottom: none;
+    padding-left: 30px;
+    padding-bottom: 0;
+    margin-bottom: 0;
+  }
+
+  .similarCard {
+    min-width: 180px;
+    width: 180px;
+  }
+}
+
+/* Large screens (desktops) */
+@media (min-width: 1024px) {
+  .detailText {
+    gap: 100px;
+    padding-right: 50px;
+  }
+
+  .detailText h2 {
+    font-size: 2rem;
+  }
+
+  .trailer iframe {
+    margin: 30px;
+  }
+
+  .category {
+    font-size: larger;
+  }
+
+  .requirements h1 {
+    font-size: 30px;
+  }
+
+  .similarGamesContainer h1 {
+    font-size: 30px;
+  }
+
+  .similarGamesContainer h1 em {
+    font-size: 35px;
+  }
+
+  .similarCard {
+    min-width: 200px;
+  }
+}
+
+/* Custom scrollbar for WebKit browsers */
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+  .gamePics::-webkit-scrollbar,
+  .similarGamesList::-webkit-scrollbar {
+    height: 8px;
+  }
+
+  .gamePics::-webkit-scrollbar-track,
+  .similarGamesList::-webkit-scrollbar-track {
+    background: #1f2122;
+    border-radius: 10px;
+  }
+
+  .gamePics::-webkit-scrollbar-thumb,
+  .similarGamesList::-webkit-scrollbar-thumb {
+    background: palevioletred;
+    border-radius: 10px;
+  }
+}
+/* Compatibility Test Modal Styles */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modalContent {
+  background: #1f2122;
+  padding: 30px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 500px;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  border: 1px solid palevioletred;
+}
+
+.closeButton {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.compatibilityForm {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.inputGroup label {
+  color: #f5f6fa;
+  font-size: 14px;
+}
+
+.inputGroup input,
+.inputGroup select {
+  padding: 12px;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+  color: white;
+  font-size: 14px;
+}
+
+.checkButton {
+  background: palevioletred;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.resultContainer {
+  color: white;
+  background: #23272b;
+  border-radius: 10px;
+  padding: 32px 32px 24px 32px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  min-height: 120px;
+  box-shadow: 0 2px 16px 0 rgba(236, 96, 144, 0.08);
+  font-size: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.gameName {
+  font-size: 1.5rem;
+  color: #b16cff; /* bluish-pink */
+  font-weight: 700;
+  margin-bottom: 18px;
+  margin-top: 0;
+}
+
+.resultContainer h3 {
+  margin-bottom: 24px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-top: 0;
+}
+
+.suggestions {
+  margin-top: 18px;
+  padding: 16px 20px;
+  background: rgba(236, 96, 144, 0.08);
+  border-radius: 8px;
+  width: 100%;
+}
+
+.suggestions h4 {
+  margin-bottom: 10px;
+  font-size: 1rem;
+  color: #ec6090;
+}
+
+.suggestions ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.resultDetails {
+  margin-top: 20px;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.resultDetails ul {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.resultDetails li {
+  padding: 5px 0;
+}
+
+.tryAgainButton {
+  background: #00a8ff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+/* Add to existing styles */
+.requirements {
+  position: relative;
+}
+
+.runTestButton {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: palevioletred;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.modalContent {
+  width: 700px;
+  max-width: 90vw;
+  max-height: 80vh;
+  padding: 40px;
+}
+
+.compatibilityForm {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.inputGroup {
+  margin-bottom: 15px;
+}
+
+.inputGroup label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.inputGroup select,
+.inputGroup input {
+  width: 100%;
+  padding: 12px 15px;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+  color: white;
+  font-size: 14px;
+}
+
+.checkButton {
+  grid-column: span 2;
+  padding: 14px;
+  background: linear-gradient(to right, #ec6090, #d44d7a);
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.scoreDisplay {
+  font-size: 18px;
+  margin: 15px 0;
+  text-align: center;
+}
+
+.scoreDisplay span {
+  color: #00a8ff;
+  font-weight: bold;
+}
+
+/* Performance level colors */
+.excellent {
+  color: #4cd137;
+}
+.good {
+  color: #7bed9f;
+}
+.marginal {
+  color: #fdcb6e;
+}
+.insufficient {
+  color: #e84118;
+}
+.sufficient {
+  color: #4cd137;
+}
+/* v3 */
+/* Search and Scrollable Dropdown Styles */
+.searchInput {
+  width: 100%;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+  color: white;
+  font-size: 14px;
+}
+
+.selectWrapper {
+  position: relative;
+  max-height: 200px;
+  overflow-y: auto;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+}
+
+.selectWrapper select {
+  width: 100%;
+  border: none;
+  background: rgba(0, 0, 0, 0.3);
+  color: white;
+  padding: 0;
+}
+
+.selectWrapper select option {
+  padding: 10px 15px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.selectWrapper select option:hover {
+  background: rgba(0, 168, 255, 0.2);
+}
+
+/* Custom scrollbar */
+.selectWrapper::-webkit-scrollbar {
+  width: 8px;
+}
+
+.selectWrapper::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+}
+
+.selectWrapper::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+}
+
+.selectWrapper::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+/* Updated System Requirements Header */
+.requirementsHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.addToLibraryBtn {
+  background: #4e49ce;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+  flex: 1;
+  max-width: 180px;
+  position: relative;
+  z-index: 10;
+}
+
+.addToLibraryBtn:hover {
+  background: #3a36b0;
+}
+
+.runTestButton {
+  padding: 12px 20px;
+  font-size: 15px;
+  background: linear-gradient(to right, #ec6090, #d44d7a);
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+  flex: 1;
+  max-width: 200px;
+  text-align: center;
+  justify-content: center;
+}
+
+.runTestButton:hover {
+  background: linear-gradient(to right, #d44d7a, #c23a66);
+}
+
+.requirementsTitle {
+  flex: 2;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  font-style: italic;
+  margin: 0 20px;
+}
+
+.requirementsTitle em {
+  color: palevioletred;
+  text-decoration: underline;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .requirementsHeader {
+    flex-direction: column;
+    gap: 15px;
+    padding-top: 20px;
+  }
+  
+  .addToLibraryBtn,
+  .runTestButton {
+    max-width: 100%;
+    width: 100%;
+  }
+  
+  .requirementsTitle {
+    order: -1; /* Moves title to top on mobile */
+    margin-bottom: 10px;
+  }
+}
+/* WebKit scrollbar styling (Chrome, Edge, Safari) */
+.gamePics::-webkit-scrollbar,
+.similarGamesList::-webkit-scrollbar {
+  height: 8px;
+}
+
+.gamePics::-webkit-scrollbar-track,
+.similarGamesList::-webkit-scrollbar-track {
+  background: #1f2122;
+  border-radius: 10px;
+}
+
+.gamePics::-webkit-scrollbar-thumb,
+.similarGamesList::-webkit-scrollbar-thumb {
+  background: rgb(0, 0, 0);
+  border-radius: 10px;
+}
+
+/* Firefox scrollbar styling */
+.gamePics,
+.similarGamesList {
+  scrollbar-width:auto;
+  scrollbar-color: rgb(120, 115, 115) #242323;
+}
+/* Reviews Section Styles */
+.reviewsSection {
+  width: 90%;
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 20px;
+  color: aliceblue;
+  background: #1f2122;
+  border-radius: 23px;
+}
+
+.reviewsContainer {
+  margin: 10px 0;
+  padding: 10px 0;
+}
+
+.reviewsContainer h1 {
+  font-size: 1.5rem;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.reviewsContainer h1 em {
+  color: palevioletred;
+  text-decoration: underline;
+  font-size: 1.7rem;
+}
+
+.addReviewForm {
+  background: #2a2d2e;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+}
+
+.addReviewForm h3 {
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.reviewInput {
+  width: 100%;
+  min-height: 100px;
+  padding: 15px;
+  margin-bottom: 15px;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  color: white;
+  font-size: 14px;
+  resize: vertical;
+}
+
+.ratingInput {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.ratingInput label {
+  margin-right: 10px;
+}
+
+.ratingInput select {
+  padding: 8px 12px;
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+  color: white;
+}
+
+.submitReviewBtn {
+  background: palevioletred;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.submitReviewBtn:hover {
+  background: #d44d7a;
+}
+
+.reviewsList {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.reviewsList::-webkit-scrollbar {
+  width: 10px;
+  background: #e0e0e0; /* Light grey background */
+  border-radius: 8px;
+}
+
+.reviewsList::-webkit-scrollbar-thumb {
+  background: #888; /* Darker grey thumb */
+  border-radius: 8px;
+}
+
+.reviewsList::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+.reviewCard {
+  background: #2a2d2e;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.reviewHeader {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.reviewerAvatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 15px;
+}
+
+.reviewRating {
+  color: gold;
+  font-size: 16px;
+}
+
+.starFilled {
+  color: gold;
+}
+
+.starEmpty {
+  color: #666;
+}
+
+.reviewText {
+  color: #ddd;
+  line-height: 1.6;
+}
+
+.noReviews {
+  text-align: center;
+  color: #666;
+  padding: 30px 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .reviewHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .reviewerAvatar {
+    margin-bottom: 10px;
+  }
+}

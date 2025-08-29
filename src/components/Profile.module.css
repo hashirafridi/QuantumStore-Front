@@ -1,0 +1,429 @@
+.profileBanner {
+  margin: 0 auto;
+  padding: 1rem;
+  max-width: 100%;
+}
+
+.profileContainer {
+  background-color: #333536;
+  width: 90%;
+  max-width: 1200px;
+  margin: 2rem auto;
+  display: flex;
+  flex-direction: column;
+  border-radius: 23px;
+  padding: 2rem;
+  box-sizing: border-box;
+}
+
+.mainProfile {
+  background-color: #1f2122;
+  width: 100%;
+}
+
+.profileInfo {
+  width: 100%;
+  background-color: #1f2122;
+  border-radius: 23px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2rem;
+  padding: 1.5rem;
+  box-sizing: border-box;
+}
+
+.profileInfo img {
+  border-radius: 23px;
+  object-fit: cover;
+  width: 300px;
+  height: 300px;
+  max-width: 100%;
+}
+
+.profileText {
+  flex: 1;
+  min-width: 300px;
+  padding: 1rem;
+  line-height: 1.6;
+}
+
+.profileText > * {
+  margin: 0.5rem 0;
+  padding: 0.5rem 0;
+}
+
+.profileText h3 {
+  color: aliceblue;
+  background: palevioletred;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  border-radius: 30px;
+  width: fit-content;
+  display: inline-block;
+  margin: 0.5rem 0;
+}
+
+.profileText h3:hover {
+  background: none;
+  border: 1px solid palevioletred;
+  color: palevioletred;
+}
+
+.profileText h2 {
+  color: aliceblue;
+  font-size: 2.5rem;
+  margin: 1rem 0;
+}
+
+.profileText p {
+  color: gray;
+  word-spacing: 1px;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.profileText a {
+  color: palevioletred;
+  text-decoration: none;
+  border: 1px solid palevioletred;
+  border-radius: 20px;
+  padding: 0.5rem 1rem;
+  display: inline-block;
+  margin: 0.5rem 0;
+  transition: all 0.3s ease;
+}
+
+.profileText a:hover {
+  background: white;
+  border-color: white;
+}
+
+.profileStatus {
+  background: #333536;
+  border-radius: 10px;
+  min-width: 200px;
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+.profileStatus ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  color: lightslategray;
+}
+
+.profileStatus ul li {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid gray;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.profileStatus ul li em {
+  color: palevioletred;
+  font-style: normal;
+}
+
+.gamingLibrary {
+  margin: 2rem 0;
+  padding: 1rem;
+}
+
+.library {
+  width: 100%;
+  padding: 1.5rem;
+  margin: 1rem auto;
+  background: #1f2122;
+  border-radius: 23px;
+}
+
+.library h1 {
+  color: palevioletred;
+  font-size: 2rem;
+  margin: 0 0 1rem 0;
+  padding: 0;
+}
+
+.library h1 em {
+  color: aliceblue;
+  text-decoration: underline;
+}
+
+.libraryList {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.libraryCard {
+  color: aliceblue;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid gray;
+  padding: 1.5rem 0;
+}
+
+.libraryCard img {
+  border-radius: 10px;
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+}
+
+.libraryCardContent {
+  flex: 1;
+  min-width: 200px;
+}
+
+.libraryCard h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.libraryCard h3 em {
+  color: gray;
+  font-weight: 100;
+  font-size: 0.9rem;
+  display: block;
+  margin-top: 0.5rem;
+}
+
+.libraryCard button {
+  color: gray;
+  background: none;
+  border: 1px solid gray;
+  padding: 0.75rem 1.5rem;
+  border-radius: 23px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.libraryCard button:hover {
+  color: palevioletred;
+  border-color: palevioletred;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .profileInfo {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .profileText {
+    text-align: center;
+  }
+  
+  .profileText h3,
+  .profileText a {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .profileStatus {
+    width: 100%;
+    max-width: 400px;
+  }
+}
+
+@media (max-width: 768px) {
+  .profileContainer {
+    padding: 1rem;
+    width: 95%;
+  }
+  
+  .profileText h2 {
+    font-size: 2rem;
+  }
+  
+  .libraryCard {
+    justify-content: center;
+    text-align: center;
+    gap: 1.5rem;
+  }
+  
+  .libraryCardContent {
+    text-align: center;
+  }
+  
+  .libraryCard button {
+    margin-top: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .profileText h2 {
+    font-size: 1.5rem;
+  }
+  
+  .profileText h3 {
+    font-size: 0.9rem;
+    padding: 0.3rem 0.8rem;
+  }
+  
+  .libraryCard {
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem 0;
+  }
+  
+  .libraryCard button {
+    width: 100%;
+    max-width: 200px;
+  }
+}
+
+
+
+/* Modal Overlay */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+  backdrop-filter: blur(3px);
+}
+
+/* Edit Modal */
+.editModal {
+  background: #23242a;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.35);
+  padding: 2.5rem 2rem 2rem 2rem;
+  min-width: 340px;
+  max-width: 95vw;
+  width: 400px;
+  color: #fff;
+  position: relative;
+  animation: modalFadeIn 0.3s;
+}
+
+@keyframes modalFadeIn {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.editModal h2 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  font-size: 1.6rem;
+  color: #fff;
+  text-align: center;
+}
+
+.editForm {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.editForm label {
+  display: flex;
+  flex-direction: column;
+  font-size: 1rem;
+  color: #e0e0e0;
+  gap: 0.5rem;
+}
+
+.editForm input[type="text"],
+.editForm select {
+  background: #2a2b2c;
+  border: 1.5px solid #3a3f44;
+  border-radius: 8px;
+  color: #fff;
+  padding: 10px 12px;
+  font-size: 1rem;
+  margin-top: 0.2rem;
+  transition: border-color 0.2s;
+}
+
+.editForm input[type="text"]:focus,
+.editForm select:focus {
+  outline: none;
+  border-color: palevioletred;
+}
+
+.avatarOptions {
+  display: flex;
+  gap: 12px;
+  margin-top: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.avatarOptions img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+  background: #2a2b2c;
+}
+
+.selectedAvatar {
+  border: 2px solid palevioletred !important;
+  box-shadow: 0 0 0 3px rgba(199,21,133,0.15);
+}
+
+.editModalActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.editModalActions button {
+  background: palevioletred;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 22px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.editModalActions button:hover {
+  background: #d63384;
+  transform: translateY(-2px);
+}
+
+.editModalActions button:first-child {
+  background: #2a2b2c;
+  color: #fff;
+  border: 1.5px solid #3a3f44;
+}
+
+.editModalActions button:first-child:hover {
+  background: #3a3f44;
+}
+
+@media (max-width: 500px) {
+  .editModal {
+    width: 98vw;
+    min-width: unset;
+    padding: 1.2rem 0.5rem 1.5rem 0.5rem;
+  }
+  .editForm label {
+    font-size: 0.95rem;
+  }
+  .editModal h2 {
+    font-size: 1.2rem;
+  }
+} 

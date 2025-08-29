@@ -1,0 +1,387 @@
+.mains {
+  background-color: #333536;
+  min-height: 100vh;
+}
+
+/* Intro Section */
+.intro {
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  background: none;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.intro_card {
+  border-radius: 23px;
+  min-height: 380px;
+  background-position: center center;
+  background-size: cover;
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  position: relative;
+  background-color: rgba(31, 33, 34, 0.8);
+  display: flex;
+  align-items: center;
+}
+
+.intro_cardtext {
+  padding: 2rem;
+  color: aliceblue;
+  text-align: left;
+  width: 100%;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  display: flex;
+  font-size: 1.1rem;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.intro_cardtext > * {
+  margin: 0.75rem 0;
+}
+
+.intro_cardtext h4 {
+  font-size: 1.5rem;
+  color: aliceblue;
+  margin-bottom: 1rem;
+}
+
+.intro_cardtext h1 {
+  margin-bottom: 1.5rem;
+  font-size: 2.5rem;
+  color: aliceblue;
+  line-height: 1.2;
+}
+
+.intro_cardtext h1 em {
+  color: palevioletred;
+}
+
+.intro_cardtext a {
+  color: aliceblue;
+  text-decoration: none;
+  background: palevioletred;
+  padding: 0.75rem 1.5rem;
+  margin: 1rem 0 0 0;
+  border-radius: 30px;
+  display: inline-block;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+.intro_cardtext a:hover {
+  color: palevioletred;
+  background: aliceblue;
+  transform: translateY(-2px);
+}
+
+/* Most Popular Section */
+.mostPopular {
+  padding: 3rem 0;
+}
+
+.popular {
+  background: #1f2122;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  border-radius: 23px;
+}
+
+.popular h1 {
+  color: #fff;
+  font-size: 2.25rem;
+  margin-bottom: 2.5rem;
+  text-align: center;
+}
+
+.popular h1 em {
+  color: #ec6090;
+  font-size: 2.5rem;
+}
+
+.cardSection {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+  padding: 0 1rem;
+}
+
+.popularCard {
+  background: #3b3b3b;
+  border-radius: 23px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.popularCard:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.popularCard img {
+  width: 95%;
+  height: 200px;
+  object-fit: cover;
+  padding: 10px;
+  margin: auto;
+  border-radius: 23px;
+}
+
+.cardtext {
+  padding: 1.5rem;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.cardtext h3 {
+  color: #f9f9f9;
+  font-size: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.cardtext div h4 {
+  color: #d1cfd0;
+}
+
+.cardtext ul {
+  display: flex;
+  list-style: none;
+  gap: 1rem;
+  color: #fff;
+  margin-top: auto;
+  padding-top: 1rem;
+  flex-wrap: wrap;
+}
+.discoverbtn {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.discoverbtn a {
+  display: inline-block;
+  padding: 0.75rem 1.75rem;
+  background: #ec6090;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  font-size: 1.1rem;
+}
+
+.discoverbtn a:hover {
+  background: #d44d7a;
+  transform: translateY(-2px);
+}
+
+/* Gaming Library Section */
+.gamingLibrary {
+  padding: 3rem 0;
+  background: #1f2122;
+}
+
+.library {
+  width: 90%;
+  max-width: 1200px;
+  padding: 2rem;
+  margin: 0 auto;
+  background: #27292a;
+  border-radius: 23px;
+  position: relative;
+}
+
+.library h1 {
+  color: palevioletred;
+  text-decoration: none;
+  font-size: 2.25rem;
+  padding: 0 0 1rem 0;
+  margin: 0 0 1.5rem 0;
+  border-bottom: 1px solid #333536;
+}
+
+.library h1 em {
+  color: aliceblue;
+  text-decoration: underline;
+}
+
+.libraryList {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.librarycard {
+  color: aliceblue;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid #333536;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.librarycard:last-child {
+  border-bottom: none;
+}
+
+.librarycard:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.librarycard img {
+  border-radius: 10px;
+  width: 120px;
+  height: 80px;
+  object-fit: cover;
+}
+
+.librarycard h3 {
+  flex: 1;
+  min-width: 200px;
+}
+
+.librarycard h3 em {
+  color: gray;
+  font-weight: 100;
+  font-size: 0.9rem;
+  display: block;
+  margin-top: 0.5rem;
+}
+
+.librarycard a {
+  text-decoration: none;
+  color: gray;
+  background: none;
+  border: 1px solid gray;
+  padding: 0.75rem 1.5rem;
+  border-radius: 23px;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.librarycard a:hover {
+  color: palevioletred;
+  border-color: palevioletred;
+}
+
+.librarybtn {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.librarybtn a {
+  color: white;
+  text-decoration: none;
+  background: palevioletred;
+  padding: 0.75rem 1.75rem;
+  border-radius: 30px;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.librarybtn a:hover {
+  background: #d44d7a;
+  transform: translateY(-2px);
+}
+
+.placeholderImage {
+  width: 100%;
+  height: 200px;
+  background: #27292a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+  font-size: 1.125rem;
+  border-radius: 15px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 1024px) {
+  .intro_cardtext h1 {
+    font-size: 2rem;
+  }
+  
+  .intro_cardtext h4 {
+    font-size: 1.25rem;
+  }
+  
+  .cardSection {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .intro_card {
+    min-height: 300px;
+    padding: 1.5rem;
+  }
+  
+  .intro_cardtext {
+    padding: 1rem;
+  }
+  
+  .intro_cardtext h1 {
+    font-size: 1.75rem;
+  }
+  
+  .popular h1,
+  .library h1 {
+    font-size: 1.75rem;
+  }
+  
+  .librarycard {
+    justify-content: center;
+    text-align: center;
+  }
+  
+  .librarycard h3 {
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .intro_card {
+    min-height: 250px;
+  }
+  
+  .intro_cardtext h1 {
+    font-size: 1.5rem;
+  }
+  
+  .intro_cardtext h4 {
+    font-size: 1.1rem;
+  }
+  
+  .cardSection {
+    grid-template-columns: 1fr;
+  }
+  
+  .librarycard {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .librarycard a {
+    margin-top: 1rem;
+  }
+  .popularFlex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+  }
+}

@@ -1,0 +1,189 @@
+.header {
+  width: 70vw;
+  margin: 15px auto 0 auto;
+  padding: 10px 0;
+  /* No background or border for pure HTML match */
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  justify-content: space-between;
+  position: relative;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.mainLogo {
+  border-right: 1px solid gray;
+  padding-right: 70px;
+  display: flex;
+  align-items: center;
+}
+
+.mainLogo img {
+  max-width: 100px;
+  transition: transform 0.3s ease;
+}
+
+.mainLogo img:hover {
+  transform: scale(1.05);
+}
+
+.searchBox {
+  background-color: gray;
+  width: 400px;
+  height: 50px;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  border-radius: 30px;
+  padding: 0px 20px;
+  position: absolute;
+  left: 36%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  border: none;
+  box-shadow: none;
+  z-index: 2;
+}
+
+.searchBox i {
+  color: #fff;
+  font-size: 18px;
+  margin-right: 10px;
+}
+
+.searchBox input {
+  background: none;
+  border: none;
+  margin: 10px 0 10px 10px;
+  width: 100%;
+  min-width: 0;
+  font-size: 20px;
+  height: 40px;
+  color: #fff;
+  outline: none;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.searchBox input::placeholder {
+  color: #fff;
+  opacity: 0.7;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+  padding: 5px;
+  margin: 5px;
+  color: aliceblue;
+}
+
+.navbar ul li {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.navbar ul li a {
+  color: gray;
+  text-decoration: none;
+  font-size: 22px;
+  transition: color 0.5s;
+}
+
+.navbar ul li a:hover {
+  color: palevioletred;
+}
+
+.profilePic {
+  background: #2a2b2c;
+  border-radius: 20px;
+  padding: 8px 15px;
+}
+
+.profilePic a {
+  color: aliceblue;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.profilePic img {
+  border-radius: 40px;
+  width: 35px;
+  height: 35px;
+  border: none;
+  margin-left: 5px;
+}
+
+@media (max-width: 1200px) {
+  .header {
+    width: 95vw;
+  }
+  .top {
+    width: 100%;
+  }
+}
+
+@media (max-width: 900px) {
+  .header {
+    width: 100vw;
+    padding: 0 10px;
+  }
+  .top {
+    flex-direction: column;
+    align-items: stretch;
+    margin: 0;
+    width: 100%;
+    gap: 24px;
+  }
+  .mainLogo {
+    padding-right: 0;
+    border-right: none;
+    margin-bottom: 10px;
+    order: 1;
+    justify-content: center;
+  }
+  .navbar {
+    order: 2;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+  }
+  .navbar ul {
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+    justify-content: center;
+  }
+  .searchBox {
+    position: static;
+    margin: 10px auto 0 auto;
+    left: unset;
+    top: unset;
+    transform: none;
+    width: 90vw;
+    max-width: 350px;
+    order: 3;
+  }
+  .mainLogo img {
+    max-width: 150px;
+  }
+  .navbar ul li a {
+    font-size: 20px;
+  }
+  .searchBox input {
+    font-size: 18px;
+  }
+} 

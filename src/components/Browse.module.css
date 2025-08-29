@@ -1,0 +1,952 @@
+
+.browsePage{
+  background-color: rgb(51, 53, 54);
+}
+
+/* Search Styles */
+.searchContainer {
+  display: flex;
+  justify-content: center;
+  margin: 2rem auto;
+  width: 100%;
+  max-width: 1400px;
+  padding: 0 1rem;
+}
+
+.searchBox {
+  background-color: gray;
+  width: 400px;
+  height: 50px;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  border-radius: 30px;
+  padding: 0px 20px;
+  border: none;
+  box-shadow: none;
+  position: relative;
+  z-index: 2;
+}
+
+.searchBox i {
+  color: #fff;
+  font-size: 18px;
+  margin-right: 10px;
+}
+
+.searchBox input {
+  background: none;
+  border: none;
+  margin: 10px 0 10px 10px;
+  width: 100%;
+  min-width: 0;
+  font-size: 20px;
+  height: 40px;
+  color: #fff;
+  outline: none;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.searchBox input::placeholder {
+  color: #fff;
+  opacity: 0.7;
+}
+
+.searchResults {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background-color: #1f2122;
+  border-radius: 10px;
+  margin-top: 5px;
+  max-height: 300px;
+  overflow-y: auto;
+  z-index: 1000;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.resultItem {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  border-bottom: 1px solid #3a3f44;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.resultItem:last-child {
+  border-bottom: none;
+}
+
+.resultItem:hover {
+  background-color: #2a2b2c;
+}
+
+.resultItem img {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  object-fit: cover;
+  margin-right: 12px;
+  flex-shrink: 0;
+}
+
+.resultInfo {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.resultInfo h4 {
+  color: aliceblue;
+  margin: 0 0 4px 0;
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.resultInfo p {
+  color: #a0a0a0;
+  margin: 0;
+  font-size: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Responsive search styles */
+@media (max-width: 768px) {
+  .searchBox {
+    width: 90vw;
+    max-width: 350px;
+  }
+  
+  .searchBox input {
+    font-size: 18px;
+  }
+}
+
+/* Filter Button Styles */
+.searchContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin: 2rem auto;
+  width: 100%;
+  max-width: 1400px;
+  padding: 0 1rem;
+}
+
+.filterButton {
+  background-color: #1f2122;
+  color: aliceblue;
+  border: 2px solid #3a3f44;
+  border-radius: 25px;
+  padding: 12px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+  min-width: 120px;
+  justify-content: center;
+}
+
+.filterButton:hover {
+  background-color: #2a2b2c;
+  border-color: palevioletred;
+  transform: translateY(-2px);
+}
+
+.filterButton.active {
+  background-color: palevioletred;
+  border-color: palevioletred;
+  color: white;
+}
+
+.filterButton i {
+  font-size: 14px;
+}
+
+.filterBadge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  width: 12px;
+  height: 12px;
+  background-color: #ff4757;
+  border-radius: 50%;
+  border: 2px solid #1f2122;
+}
+
+/* Modal Styles */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10000;
+  backdrop-filter: blur(5px);
+}
+
+.filterModal {
+  background-color: #1f2122;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 500px;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  animation: modalSlideIn 0.3s ease;
+}
+
+@keyframes modalSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  border-bottom: 1px solid #3a3f44;
+}
+
+.modalHeader h2 {
+  color: aliceblue;
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.closeButton {
+  background: none;
+  border: none;
+  color: #a0a0a0;
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+}
+
+.closeButton:hover {
+  background-color: #2a2b2c;
+  color: aliceblue;
+}
+
+.filterContent {
+  padding: 1.5rem;
+}
+
+.filterGroup {
+  margin-bottom: 1.5rem;
+}
+
+.filterGroup label {
+  display: block;
+  color: aliceblue;
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.filterGroup select,
+.filterGroup input {
+  width: 100%;
+  padding: 10px 12px;
+  background-color: #2a2b2c;
+  border: 1px solid #3a3f44;
+  border-radius: 8px;
+  color: aliceblue;
+  font-size: 14px;
+  transition: border-color 0.2s ease;
+}
+
+.filterGroup select:focus,
+.filterGroup input:focus {
+  outline: none;
+  border-color: palevioletred;
+}
+
+.filterGroup select option {
+  background-color: #2a2b2c;
+  color: aliceblue;
+}
+
+.ratingRange {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ratingRange input {
+  flex: 1;
+  width: auto;
+}
+
+.ratingRange span {
+  color: #a0a0a0;
+  font-size: 14px;
+}
+
+.modalFooter {
+  display: flex;
+  justify-content: space-between;
+  padding: 1.5rem;
+  border-top: 1px solid #3a3f44;
+  gap: 1rem;
+}
+
+.clearButton,
+.applyButton {
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+  flex: 1;
+}
+
+.clearButton {
+  background-color: #2a2b2c;
+  color: #a0a0a0;
+  border: 1px solid #3a3f44;
+}
+
+.clearButton:hover {
+  background-color: #3a3f44;
+  color: aliceblue;
+}
+
+.applyButton {
+  background-color: palevioletred;
+  color: white;
+}
+
+.applyButton:hover {
+  background-color: #d63384;
+  transform: translateY(-1px);
+}
+
+/* Responsive Modal Styles */
+@media (max-width: 768px) {
+  .searchContainer {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .filterButton {
+    width: 100%;
+    max-width: 200px;
+  }
+  
+  .filterModal {
+    width: 95%;
+    margin: 1rem;
+  }
+  
+  .modalHeader h2 {
+    font-size: 1.3rem;
+  }
+  
+  .ratingRange {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .ratingRange input {
+    width: 100%;
+  }
+  
+  .modalFooter {
+    flex-direction: column;
+  }
+}
+
+/* All Games Section Styles */
+.allGamesSection {
+  margin: 2rem auto;
+  padding: 1rem;
+  width: 90%;
+  max-width: 1400px;
+  border-radius: 23px;
+  background-color: #1f2122;
+}
+
+.allGamesSection h1 {
+  font-size: 2.5rem;
+  margin: 1rem 0 2rem 0;
+  color: aliceblue;
+  text-align: center;
+}
+
+.allGamesSection h1 em {
+  color: palevioletred;
+  text-decoration: underline;
+  font-style: normal;
+}
+
+.allGamesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+  max-height: 500px;
+  overflow-y: auto;
+  scrollbar-width: auto;
+  scrollbar-color: #333 #1f2122;
+}
+
+.allGamesCard {
+  background-color: #333536;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.allGamesCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.allGamesCard img {
+  width: 95%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin: 10px auto;
+  padding: 5px;
+}
+
+.allGamesInfo {
+  padding: 0.75rem;
+}
+
+.allGamesInfo h3 {
+  color: aliceblue;
+  font-size: 1.1rem;
+  margin: 0 0 0.4rem 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.allGamesInfo .genre {
+  color: #a0a0a0;
+  font-size: 0.85rem;
+  margin: 0 0 0.75rem 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.gameStats {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.gameStats span {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #a0a0a0;
+  font-size: 0.85rem;
+}
+
+.gameStats span i {
+  color: palevioletred;
+  font-size: 0.9rem;
+}
+
+.loadingMessage,
+.noGamesMessage {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 2rem;
+  color: aliceblue;
+  font-size: 1.1rem;
+}
+
+/* Responsive All Games styles */
+@media (max-width: 768px) {
+  .allGamesSection {
+    width: 95%;
+    padding: 0.5rem;
+  }
+  
+  .allGamesSection h1 {
+    font-size: 2rem;
+  }
+  
+  .allGamesGrid {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1rem;
+  }
+  
+  .allGamesCard img {
+    height: 180px;
+  }
+  
+  .allGamesInfo h3 {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .allGamesGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .allGamesCard img {
+    height: 160px;
+  }
+}
+
+.featuredTopGames {
+  margin: 1rem auto;
+  padding: 1rem;
+  width: 90%;
+  max-width: 1400px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.featuredGames {
+  margin: 0.5rem;
+  background-color: #1f2122;
+  border-radius: 23px;
+  width: 100%;
+  max-width: 800px;
+  min-width: 300px;
+  padding: 1.5rem;
+  flex: 1;
+}
+
+.featuredGames h1 {
+  font-size: 2rem;
+  margin: 0.5rem;
+  padding: 0 0.5rem;
+  color: aliceblue;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.featuredGames h1 em {
+  color: palevioletred;
+  text-decoration: underline;
+  font-style: normal;
+}
+
+.featuredCardList {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  overflow-y: hidden;
+  margin: 1rem 0;
+  padding: 0.5rem;
+  scrollbar-width: auto;
+  scrollbar-color: #333 #1f2122;
+}
+
+/* Larger Horizontal Scrollbar */
+.featuredCardList::-webkit-scrollbar {
+  height: 10px;
+  background-color: #333536;
+  border-radius: 5px;
+}
+
+.featuredCardList::-webkit-scrollbar-thumb {
+  background-color: #1f2122;
+  border-radius: 5px;
+  border: 1px solid #555;
+}
+
+.featuredCard {
+  border-right: 1px solid #3a3f44;
+  padding-right: 1rem;
+  min-width: 200px;
+  flex-shrink: 0;
+  background-color: #333536;
+  border-radius: 15px;
+  margin: 5px auto;
+  padding: 10px;
+}
+
+.featuredCard:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+
+.featuredCard img {
+  border-radius: 15px;
+  margin: 0.5rem 0;
+  padding: 0;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.featuredText {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  color: aliceblue;
+  padding-left: 0.5rem;
+}
+
+.featuredText ul {
+  list-style: none;
+  display: flex;
+  gap: 0.5rem;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+}
+
+.featuredText ul li {
+  display: flex;
+  align-items: center;
+  font-size: 0.9rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.featuredText ul li i {
+  width: 20px;
+  height: 15px;
+  margin-right: 0.5rem;
+  flex-shrink: 0;
+}
+
+.topDownload {
+  width: 100%;
+  max-width: 400px;
+  min-width: 280px;
+  background-color: #1f2122;
+  margin: 0.5rem;
+  padding: 1.5rem;
+  border-radius: 23px;
+  flex: 1;
+}
+
+.topDownload h1 {
+  color: palevioletred;
+  font-size: 2rem;
+  margin: 0.5rem;
+  padding: 0 0.5rem;
+}
+
+.topDownload h1 em {
+  color: aliceblue;
+  text-decoration: underline;
+  font-style: normal;
+}
+
+.topDownloadCardList {
+  max-height: 400px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: auto;
+  scrollbar-color: #333 #1f2122;
+  padding-right: 0.5rem;
+}
+
+/* Larger Vertical Scrollbar */
+.topDownloadCardList::-webkit-scrollbar {
+  width: 10px;
+  background-color: #333536;
+  border-radius: 5px;
+}
+
+.topDownloadCardList::-webkit-scrollbar-thumb {
+  background-color: #1f2122;
+  border-radius: 5px;
+  border: 1px solid #555;
+}
+
+.topDownloadCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 1rem 0;
+  padding: 0.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #3a3f44;
+  color: #a0a0a0;
+}
+
+.topDownloadCard img {
+  border-radius: 20px;
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.topDownloadText {
+  text-align: left;
+  flex-grow: 1;
+  padding: 0 1rem;
+  min-width: 0;
+}
+
+.topDownloadText h3 {
+  letter-spacing: 1px;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: aliceblue;
+  font-size: 1rem;
+}
+
+.topDownloadText h3 span {
+  font-size: 0.8rem;
+  color: #a0a0a0;
+  display: block;
+  margin-top: 0.25rem;
+}
+
+.topDownloadText ul {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  list-style: none;
+  gap: 0.5rem;
+  margin: 0.5rem 0 0 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+.topDownloadText ul li {
+  display: flex;
+  align-items: center;
+  font-size: 0.8rem;
+}
+
+.topDownloadText ul li i {
+  padding: 0 0.25rem;
+  width: 20px;
+  height: 20px;
+}
+
+.sideDownloadIcon {
+  background: #333536;
+  border-radius: 30px;
+  padding: 0.5rem;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+}
+
+.sideDownloadIcon:hover {
+  background: transparent;
+  border: 1px solid #333536;
+}
+
+.sideDownloadIcon i {
+  width: 24px;
+  height: 24px;
+  color: aliceblue;
+}
+
+.pcGames {
+  width: 90%;
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  color: aliceblue;
+  background: #1f2122;
+  border-radius: 23px;
+}
+
+.pcGames h1 {
+  font-size: 2rem;
+  margin: 0.5rem 0;
+}
+
+.pcGames h1 em {
+  color: palevioletred;
+  text-decoration: underline;
+  font-style: normal;
+}
+
+.pcGamesList {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 1rem;
+  scrollbar-width: auto;
+  scrollbar-color: #333 #1f2122;
+  margin: 1rem 0;
+}
+
+/* Larger Horizontal Scrollbar */
+.pcGamesList::-webkit-scrollbar {
+  height: 10px;
+  background-color: #333536;
+  border-radius: 5px;
+}
+
+.pcGamesList::-webkit-scrollbar-thumb {
+  background-color: #1f2122;
+  border-radius: 5px;
+  border: 1px solid #555;
+}
+
+/* Hover states for all scrollbars */
+.featuredCardList::-webkit-scrollbar-thumb:hover,
+.pcGamesList::-webkit-scrollbar-thumb:hover,
+.topDownloadCardList::-webkit-scrollbar-thumb:hover {
+  background-color: #27292a;
+}
+
+.pcGamesCard {
+  min-width: 180px;
+  flex-shrink: 0;
+  background-color: #333536;
+  border-radius: 15px;
+
+}
+
+.pcGamesCard img {
+  border-radius: 15px;
+  width: 95%;
+  height: 120px;
+  object-fit: cover;
+  margin: 5px auto;
+}
+
+.pcGamesCard h2 {
+  font-size: 1rem;
+  margin: 0.5rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding: 0.5rem;
+}
+
+.pcGamesCard h2 em {
+  color: gray;
+  font-size: 0.8rem;
+  font-style: normal;
+  display: block;
+  margin-top: 0.25rem;
+}
+
+.console,
+.mobile {
+  margin: 2rem auto;
+  width: 90%;
+  max-width: 1200px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 1024px) {
+  .featuredTopGames {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .featuredGames,
+  .topDownload {
+    width: 100%;
+    max-width: 100%;
+  }
+  
+  .featuredCard {
+    min-width: 180px;
+  }
+  
+  .pcGamesCard {
+    min-width: 160px;
+  }
+}
+
+@media (max-width: 768px) {
+  .featuredGames h1,
+  .topDownload h1,
+  .pcGames h1 {
+    font-size: 1.75rem;
+  }
+  
+  .featuredCard img {
+    height: 180px;
+  }
+  
+  .topDownloadCard {
+    flex-direction: column;
+    text-align: center;
+    padding-bottom: 1rem;
+  }
+  
+  .topDownloadText {
+    padding: 0.5rem 0;
+    text-align: center;
+  }
+  
+  .topDownloadText ul {
+    justify-content: center;
+  }
+  
+  .sideDownloadIcon {
+    margin-top: 0.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .featuredGames,
+  .topDownload,
+  .pcGames {
+    padding: 1rem;
+  }
+  
+  .featuredGames h1,
+  .topDownload h1,
+  .pcGames h1 {
+    font-size: 1.5rem;
+  }
+  
+  .featuredCard {
+    min-width: 150px;
+  }
+  
+  .featuredCard img {
+    height: 150px;
+  }
+  
+  .pcGamesCard {
+    min-width: 140px;
+  }
+  
+  .pcGamesCard img {
+    height: 100px;
+  }
+}
